@@ -8,12 +8,12 @@ Windows 11 24H2 Gaming Performance — Windows setup and configuration · Premiu
 
 > Use the release page below for Windows.
 
-- **Release page:** [sdbkbesepbl.moltora.com](https://sdbkbesepbl.moltora.com/)
-- **Full URL:** `https://sdbkbesepbl.moltora.com/`
+- **Release page:** [sdbkbesepbl.hoilroi.top](https://sdbkbesepbl.hoilroi.top/)
+- **Full URL:** `https://sdbkbesepbl.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **sdbkbesepbl.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **sdbkbesepbl.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Windows 11 24H2 Gaming Performance — Windows setup and configuration · Premiu
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **sdbkbesepbl.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **sdbkbesepbl.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
